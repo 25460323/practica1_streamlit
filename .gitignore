@@ -1,0 +1,9 @@
+# Excluir la carpeta del entorno virtual de Python
+venv/
+
+# Archivos de caché/compilación de Python
+__pycache__/
+*.pyc
+
+# Archivos específicos de Streamlit que no son necesarios
+.streamlit/
